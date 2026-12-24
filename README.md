@@ -10,10 +10,11 @@ Permite que o usuário selecione suas cores preferidas e salva as escolhas para 
 - Retenção das escolhas mesmo após fechar o app
 
 ## 🛠 Tecnologias
-- Kotlin
-- Android Studio
-- XML (layouts)
-- SharedPreferences API
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" width="65" height="65" alt="Kotlin"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" width="65" height="65" alt="Android Studio"/>
+</p>
 
 ## 📚 Aprendizados
 - Armazenamento local com SharedPreferences
