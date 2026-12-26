@@ -21,6 +21,11 @@ Permite que o usuário selecione suas cores preferidas e salva as escolhas para 
 - Ciclo de vida de Activity
 - Boas práticas de desenvolvimento Android moderno
 
+**Demonstração :**
+<p align="center">
+  <img src="screenshot/tela.jpeg" height = "400">
+</p>
+
 ## ▶️ Como executar
 1. Clone o repositório
 2. Abra o projeto no Android Studio
