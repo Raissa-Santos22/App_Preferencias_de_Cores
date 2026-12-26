@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "android.raissa.etimpamiraissapreferenciasdecores"
+    namespace = "android.raissa.app_preferencia_de_cores"
     compileSdk = 35
 
     buildFeatures{

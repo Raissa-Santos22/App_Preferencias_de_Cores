@@ -1,4 +1,4 @@
-package android.raissa.etimpamiraissapreferenciasdecores
+package android.raissa.app_preferencia_de_cores
 
 import org.junit.Test
 

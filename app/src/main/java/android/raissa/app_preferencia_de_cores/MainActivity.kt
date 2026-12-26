@@ -1,15 +1,10 @@
-package android.raissa.etimpamiraissapreferenciasdecores
+package android.raissa.app_preferencia_de_cores
 
-import android.content.SharedPreferences
 import android.graphics.Color
 import android.os.Bundle
-import android.raissa.etimpamiraissapreferenciasdecores.databinding.ActivityMainBinding
+import android.raissa.app_preferencia_de_cores.databinding.ActivityMainBinding
 import android.view.View
-import android.widget.Toast
-import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
 import com.google.android.material.snackbar.Snackbar
 
 class MainActivity : AppCompatActivity() {

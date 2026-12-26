@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Etim Pam I Raissa Preferencias de Cores"
+rootProject.name = "App Preferencia de Cores"
 include(":app")

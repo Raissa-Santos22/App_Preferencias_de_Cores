@@ -1,4 +1,4 @@
-package android.raissa.etimpamiraissapreferenciasdecores
+package android.raissa.app_preferencia_de_cores
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
